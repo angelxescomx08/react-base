@@ -1,9 +1,10 @@
 import { createBrowserRouter } from "react-router";
+import { LoginPage } from '../components/LoginPage';
 
 export const router = createBrowserRouter([
   {
     path: "/",
-    element: <div>Hello World</div>,
+    element: <LoginPage></LoginPage>,
   },
   {
     path: "/chat",
