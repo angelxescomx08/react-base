@@ -1,5 +1,6 @@
 import { createBrowserRouter } from "react-router";
 import { LoginPage } from '../components/LoginPage';
+import { ChatPage } from "../components/ChatPage";
 
 export const router = createBrowserRouter([
   {
@@ -8,6 +9,6 @@ export const router = createBrowserRouter([
   },
   {
     path: "/chat",
-    element: <></>
+    element: <ChatPage />
   }
 ]);
