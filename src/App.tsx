@@ -1,12 +1,12 @@
+import { RouterProvider } from 'react-router'
 import './App.css'
+import { router } from './routes/app.routes'
 
 function App() {
 
   return (
     <>
-      <h1 className="text-3xl font-bold underline">
-        Hello world!
-      </h1>
+      <RouterProvider router={router} />,
     </>
   )
 }
